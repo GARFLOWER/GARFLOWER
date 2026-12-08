@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](banner.svg)
+![banner](banner.png)
 
 # GARFLOWER
 ### flower
