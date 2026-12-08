@@ -56,6 +56,6 @@
 
 <div align="center">
 
-*🌸 GARFLOWER — hecho con web, café y flores 🌸*
+<img src="https://i.pinimg.com/originals/26/e2/0a/26e20afb09b386b0085f5cac4047fdb6.gif" width="320" alt="GIF">
 
 </div>
