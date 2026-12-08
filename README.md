@@ -43,6 +43,16 @@
 
 ---
 
+### 📊 Stats
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GARFLOWER&theme=highcontrast&hide_border=true&border_radius=4.5)
+
+</div>
+
+---
+
 <table>
 <tr>
 <td valign="top">
