@@ -45,11 +45,21 @@
 
 ### 📊 Stats
 
-<div align="center">
+<table>
+<tr>
+<td valign="middle">
+<img src="gif-sobre-mi.svg" width="200" alt="GIF">
+</td>
+<td valign="middle">
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GARFLOWER&theme=highcontrast&hide_border=true&border_radius=4.5)
 
-</div>
+</td>
+<td valign="middle">
+<img src="gif-proyectos.svg" width="200" alt="GIF">
+</td>
+</tr>
+</table>
 
 ---
 
