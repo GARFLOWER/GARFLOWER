@@ -56,6 +56,6 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/26/e2/0a/26e20afb09b386b0085f5cac4047fdb6.gif" width="320" alt="GIF">
+<img src="https://i.pinimg.com/originals/17/84/b9/1784b9a1ea1b0dce10d3191fa2a4e520.gif" width="320" alt="GIF">
 
 </div>
