@@ -13,6 +13,10 @@
 
 ---
 
+<table>
+<tr>
+<td valign="top">
+
 ### 👋 Sobre mí
 
 - 🌸 Soy **flower** — `GARFLOWER` en GitHub
@@ -20,6 +24,13 @@
 - 🏠 **IMPULSO DIGITAL:** Básico $449 · Profesional $899 · Premium $1,799 USD
 - 🌎 México · Estados Unidos · España
 - 📫 Contacto comercial: pardooliva@outlook.com
+
+</td>
+<td valign="top">
+<img src="https://i.pinimg.com/originals/26/e2/0a/26e20afb09b386b0085f5cac4047fdb6.gif" width="320" alt="GIF">
+</td>
+</tr>
+</table>
 
 ---
 
