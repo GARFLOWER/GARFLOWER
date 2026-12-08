@@ -7,9 +7,13 @@
 
 🌸 Web dev · IMPULSO DIGITAL — *Tu inmobiliaria, en el mundo digital.*
 
+<a href="https://github.com/GARFLOWER"><img src="https://cdn.simpleicons.org/github/white" width="32" height="32" alt="GitHub logo"></a>
+<a href="https://impulso-digital.impulsoatelier.workers.dev/"><img src="https://cdn.simpleicons.org/googlechrome/white" width="32" height="32" alt="Website logo"></a>
+<a href="mailto:pardooliva@outlook.com"><img src="https://cdn.simpleicons.org/microsoftoutlook/white" width="32" height="32" alt="Email logo"></a>
+
 [![GitHub](https://img.shields.io/badge/GitHub-GARFLOWER-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GARFLOWER)
-[![Website](https://img.shields.io/badge/Web-IMPULSO_DIGITAL-ff4d6d?style=for-the-badge)](https://impulso-digital.impulsoatelier.workers.dev/)
-[![Email](https://img.shields.io/badge/Email-pardooliva@outlook.com-2b2d42?style=for-the-badge)](mailto:pardooliva@outlook.com)
+[![Website](https://img.shields.io/badge/Web-IMPULSO_DIGITAL-ff4d6d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://impulso-digital.impulsoatelier.workers.dev/)
+[![Email](https://img.shields.io/badge/Email-pardooliva@outlook.com-2b2d42?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:pardooliva@outlook.com)
 
 </div>
 
