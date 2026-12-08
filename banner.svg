@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0d1a"/>
+      <stop offset="55%" stop-color="#1a1033"/>
+      <stop offset="100%" stop-color="#3b0f2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff6b9d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <g fill="#ff8fb3" opacity="0.9">
+    <circle cx="1050" cy="180" r="90" fill="none" stroke="#ff8fb3" stroke-width="3" opacity="0.5"/>
+    <circle cx="1050" cy="180" r="55" fill="#ff6b9d" opacity="0.85"/>
+    <circle cx="1035" cy="165" r="10" fill="#0d0d1a"/>
+    <circle cx="1068" cy="165" r="10" fill="#0d0d1a"/>
+    <path d="M1025 200 Q1050 220 1075 200" stroke="#0d0d1a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#ffffff">
+    <text x="80" y="300" font-size="110" font-weight="800" letter-spacing="4">GARFLOWER</text>
+    <text x="84" y="360" font-size="34" fill="#ff8fb3" letter-spacing="2">flower  •  dev  •  web</text>
+    <text x="84" y="420" font-size="26" fill="#c9c9e0">Tu inmobiliaria, en el mundo digital.</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff">
+    <rect x="80" y="470" width="190" height="48" rx="24" fill="#ff4d6d"/>
+    <text x="118" y="501">GITHUB</text>
+    <rect x="290" y="470" width="190" height="48" rx="24" fill="#5865F2"/>
+    <text x="330" y="501">DISCORD</text>
+    <rect x="500" y="470" width="230" height="48" rx="24" fill="#2b2d42" stroke="#ff4d6d"/>
+    <text x="530" y="501">IMPULSO DIGITAL</text>
+  </g>
+  <text x="80" y="590" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#8a8aa8">🌸  GARFLOWER  •  github.com/GARFLOWER</text>
+</svg>
