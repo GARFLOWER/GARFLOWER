@@ -1,16 +1,21 @@
-## Hi there 👋
+<br clear="both">
 
-<!--
-**GARFLOWER/GARFLOWER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img data-importer="image" align="left" height="260" src="https://i.pinimg.com/originals/f8/fb/90/f8fb90452d47c229d2dbaaabaa0aa764.gif"  />
 
-Here are some ideas to get you started:
+###
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p data-importer="text" align="left">◇ CONNECT WITH US<br><br>🌐 WEBSITE<br><br>https://impulso-digital.impulsoatelier.workers.dev/<br><br>✉️ EMAIL<br><br>pardooliva@outlook.com</p>
+
+###
+
+<div data-importer="socials" align="left">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="52" height="40" alt="facebook logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" width="52" height="40" alt="microsoft-outlook logo"  />
+</div>
+
+###
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation" />
+
+###
