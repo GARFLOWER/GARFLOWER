@@ -27,7 +27,7 @@
 
 </td>
 <td valign="top">
-<img src="https://i.pinimg.com/originals/17/84/b9/1784b9a1ea1b0dce10d3191fa2a4e520.gif" width="320" alt="GIF">
+<img src="gif-sobre-mi.svg" width="320" alt="GIF">
 </td>
 </tr>
 </table>
