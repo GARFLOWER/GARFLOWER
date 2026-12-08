@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td valign="middle">
-<img src="gif-sobre-mi.svg" width="200" alt="GIF">
+<img src="coffee.svg" width="200" alt="Coffee">
 </td>
 <td valign="middle">
 
