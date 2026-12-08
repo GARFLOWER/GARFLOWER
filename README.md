@@ -56,7 +56,7 @@
 
 </td>
 <td valign="middle">
-<img src="gif-proyectos.svg" width="200" alt="GIF">
+<img src="city.svg" width="200" alt="City">
 </td>
 </tr>
 </table>
