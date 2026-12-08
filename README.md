@@ -43,6 +43,10 @@
 
 ---
 
+<table>
+<tr>
+<td valign="top">
+
 ### 📌 Proyectos
 
 | Proyecto | Qué es |
@@ -51,6 +55,13 @@
 | [GARFLOWER](https://github.com/GARFLOWER/GARFLOWER) | Este perfil — mi README especial de GitHub |
 
 > Para fijar repos como en la captura de InterCentury: en tu perfil → **Customize your pins** → elige hasta 6 repos.
+
+</td>
+<td valign="top">
+<img src="gif-proyectos.svg" width="320" alt="GIF">
+</td>
+</tr>
+</table>
 
 ---
 
